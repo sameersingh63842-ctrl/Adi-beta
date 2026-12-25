@@ -1,0 +1,5 @@
+.env
+*.session
+accounts_v8.json
+state_v8.json
+__pycache__/

@@ -1,0 +1,7 @@
+kurigram
+py-tgcalls
+numpy
+scipy
+motor
+dnspython
+cryptography
